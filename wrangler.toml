@@ -1,0 +1,3 @@
+name = "date-router"
+main = "src/index.js"
+compatibility_date = "2026-05-03"
